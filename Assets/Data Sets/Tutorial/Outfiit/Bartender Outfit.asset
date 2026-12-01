@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OutfitData
   outfitName: Bartender Outfit
   itemImage: {fileID: 0}
-  outfitModelPrefab: {fileID: 1916057891138589666, guid: 8e95cbe970a36c443893ca1a0eb64375, type: 3}
+  outfitModelPrefab: {fileID: 6489465329967606358, guid: bc22c6943b1d07e45b8091f4141a5e02, type: 3}

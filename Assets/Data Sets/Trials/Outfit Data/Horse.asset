@@ -13,4 +13,5 @@ MonoBehaviour:
   m_Name: Horse
   m_EditorClassIdentifier: Assembly-CSharp::OutfitData
   outfitName: Horse
-  outfitModelPrefab: {fileID: 1916057891138589666, guid: 40d65ed66d34b564a9f077a735eaf73d, type: 3}
+  itemImage: {fileID: 0}
+  outfitModelPrefab: {fileID: 5202307537801611672, guid: ef0f8eeea685d4643acc748a2d613dcd, type: 3}

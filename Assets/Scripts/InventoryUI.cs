@@ -57,11 +57,7 @@ public class InventoryUI : MonoBehaviour
             TextMeshProUGUI label = newSlot.GetComponentInChildren<TextMeshProUGUI>();
             label.text = clue.clueName;
 
-            Image slotImage = newSlot.GetComponent<Image>();
-            if (clue.itemImage != null)
-            {
-                slotImage.sprite = clue.itemImage; // icon is clue image
-            }
+           
 
            
             Button button = newSlot.GetComponent<Button>();

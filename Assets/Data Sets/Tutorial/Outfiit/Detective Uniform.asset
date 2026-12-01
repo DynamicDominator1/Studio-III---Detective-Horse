@@ -14,4 +14,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::OutfitData
   outfitName: Detective Getup
   itemImage: {fileID: 0}
-  outfitModelPrefab: {fileID: 1916057891138589666, guid: 35cabbbea24a7d245a6c496a82a71397, type: 3}
+  outfitModelPrefab: {fileID: 4366880786041671972, guid: ab0c9c43bfa2f6b4994a20b3db097216, type: 3}
