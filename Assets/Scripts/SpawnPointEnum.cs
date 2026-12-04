@@ -8,6 +8,8 @@ public enum SpawnPointEnum
     BarLevelFrontDoor,
     StreetLevelBarEntry,
     DetStreetSTART,
+    distilleryOutEntry
+
 }
 
 // enum of all build spawns

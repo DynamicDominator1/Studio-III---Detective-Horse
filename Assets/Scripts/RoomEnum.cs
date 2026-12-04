@@ -5,8 +5,8 @@ public enum RoomEnum
     WhiteBox2,
     StreetLevelONE,
     StreetLevelTWO,
-    Bar
-
+    Bar,
+    distilleryOUT,
 }
 
 // all scenes the player can move between
