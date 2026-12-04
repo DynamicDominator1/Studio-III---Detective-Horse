@@ -45,7 +45,7 @@ public class DedBoardUI : MonoBehaviour
         }
     }
 
-    
+
     bool HasAnyUnlockedBoard()
     {
         foreach (DeductionBoardData board in DeductionManager.Instance.allBoards) // check each board
@@ -61,7 +61,7 @@ public class DedBoardUI : MonoBehaviour
         bool isOpening = !boardPanel.activeSelf; // figures out if board is opening or closing
 
         // if no board has been unlocked then do nothing
-        if (isOpening && !HasAnyUnlockedBoard()) 
+        if (isOpening && !HasAnyUnlockedBoard())
         {
             return;
         }
