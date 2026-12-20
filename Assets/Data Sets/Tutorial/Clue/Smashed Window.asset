@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfaa8db2fb6404649aac8bbad838698e, type: 3}
   m_Name: Smashed Window
   m_EditorClassIdentifier: Assembly-CSharp::ClueData
-  clueName: Smashed Window
+  clueName: Window
   description: The window was broken from the outside. this is probably how the perp
     got in
   itemImage: {fileID: -1520511445, guid: 1206fa3d6c34ba6478008c311af8b17d, type: 3}

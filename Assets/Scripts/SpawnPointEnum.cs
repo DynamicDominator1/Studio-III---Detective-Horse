@@ -8,7 +8,7 @@ public enum SpawnPointEnum
     BarLevelFrontDoor,
     StreetLevelBarEntry,
     DetStreetSTART,
-    distilleryOutEntry
+    distilleryOutEntry,
 
 }
 

@@ -429,7 +429,7 @@ MonoBehaviour:
   m_Name: Dialogue
   m_EditorClassIdentifier: Assembly-CSharp::Dialogue
   graph: {fileID: 11400000}
-  position: {x: 1144, y: 1288}
+  position: {x: 1288, y: 1288}
   ports:
     keys:
     - inLine
@@ -439,10 +439,7 @@ MonoBehaviour:
       _node: {fileID: 2026386861747261359}
       _typeQualifiedName: DialogueLink, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
-      connections:
-      - fieldName: outLine
-        node: {fileID: 2833317747831575710}
-        reroutePoints: []
+      connections: []
       _direction: 0
       _connectionType: 0
       _typeConstraint: 0
@@ -556,10 +553,7 @@ MonoBehaviour:
       _node: {fileID: 2833317747831575710}
       _typeQualifiedName: DialogueLink, Assembly-CSharp, Version=0.0.0.0, Culture=neutral,
         PublicKeyToken=null
-      connections:
-      - fieldName: inLine
-        node: {fileID: 2026386861747261359}
-        reroutePoints: []
+      connections: []
       _direction: 1
       _connectionType: 0
       _typeConstraint: 0
@@ -568,8 +562,8 @@ MonoBehaviour:
   optionText: Now what?
   requiredClue: {fileID: 0}
   requiredBoard: {fileID: 0}
-  npcResponse: I'd better let the folks at the station know. Proceed if you feel
-    like it, friend. Solving this petty crime has taught me you're truly ready
+  npcResponse: Youre done! thanks for playing the tutorial demo of Detective Horse
+    <3
   boardToUnlockOn: {fileID: 0}
   connectionIndexesToUnlock: 
   boardToUnlock: {fileID: 0}

@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: dfaa8db2fb6404649aac8bbad838698e, type: 3}
   m_Name: Missing Safe
   m_EditorClassIdentifier: Assembly-CSharp::ClueData
-  clueName: Missing Safe
+  clueName: Safe
   description: A safe, or lack thereof, full of cash
   itemImage: {fileID: 467396976, guid: 1722b6145f3226543b1b9ca33efb58b3, type: 3}
